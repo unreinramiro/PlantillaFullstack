@@ -5,6 +5,20 @@
 
 # dotenv files
 .env
+.env.*
+!.env.example
+
+# Configuracion sensible de ASP.NET Core (claves de produccion)
+appsettings.Production.json
+appsettings.*.Production.json
+appsettings.*.local.json
+secrets.json
+*.secrets.json
+
+# Certificados y claves privadas
+*.p12
+*.key
+*.pem
 
 # User-specific files
 *.rsuser
